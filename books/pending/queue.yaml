@@ -3699,3 +3699,16 @@ queue:
     status: declined
     decision_note: 'Gregg 30 Nov: "Tyron Richard Sykes is a loan to a friend"'
     declined_on: 2026-11-30
+  - id: 2026-11-30-005
+    date: 2026-11-30
+    source: gmail
+    description: "Booking.com, Burnside, Stratford — £284.00, confirmation 6373628868, card charge scheduled 30 Nov"
+    amount: 284.00
+    currency: GBP
+    proposed_category: personal
+    reasoning: "Not a work trip, so it's a personal stay and not a business cost. Recorded so there's a trail."
+    evidence: [{gmail_thread: 1a22a4ae0de3b393}]
+    flags: [personal-record, not-business]
+    status: declined
+    decision_note: 'Gregg 30 Nov: "not a work trip"'
+    declined_on: 2026-11-30
