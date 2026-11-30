@@ -3649,3 +3649,27 @@ queue:
     evidence: [{gmail_thread: 1a21b8d7c42ce457}]
     flags: []
     status: pending
+
+  # ---------- 2026-11-30 scan (window 29–30 Nov) ----------
+  - id: 2026-11-30-001
+    date: 2026-11-28
+    source: gmail
+    description: "Vercel Pro — US$24.00 ($20 + $4 UK VAT), receipt #2780-2944-8670, invoice PEQ6FDZ2-0006, period 28 Nov–27 Dec, paid 28 Nov on card ••9520 (after a first failed attempt)"
+    amount: 24.00
+    currency: USD
+    proposed_category: office_costs_and_software
+    reasoning: "Your monthly Vercel plan, which counts as software under your ruling. It's the same as October. It was charged in dollars, so I'll take the sterling amount from the ••9520 statement. It only needs a yes."
+    evidence: [{gmail_thread: 1a2264d60ecf32bf}, {gmail_thread: 1a22474c4f1b453f}]
+    flags: [non-gbp, awaiting-gbp]
+    status: pending
+  - id: 2026-11-30-002
+    date: 2026-11-29
+    source: gmail
+    description: "Lebara 10GB SIM-only plan renewal £5.90 — 07884 617816 (29 Nov)"
+    amount: 5.90
+    currency: GBP
+    proposed_category: phone_and_internet
+    reasoning: "Your original business number. All three Lebara numbers are business at £5.90 under your standing ruling. It only needs a yes."
+    evidence: [{gmail_thread: 1a226949279b2867}, {gmail_thread: 1a221e46df145a20}]
+    flags: []
+    status: pending
