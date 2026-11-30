@@ -3673,3 +3673,16 @@ queue:
     evidence: [{gmail_thread: 1a226949279b2867}, {gmail_thread: 1a221e46df145a20}]
     flags: []
     status: pending
+  - id: 2026-11-30-003
+    date: 2026-11-30
+    source: gregg_chat
+    description: "AI for Marketers Summit 2027 (23–25 Feb 2027) — Summit Pass, Practitioner, US$1,395.00 less US$50.00 discount = US$1,345.00, invoice 30160012 (MVP Media / GSMI), paid 30 Nov on Mastercard ••9520"
+    amount: 1345.00
+    currency: USD
+    proposed_category: training_and_courses
+    reasoning: "The marketing AI conference for the Vegas business trip. Training that keeps your existing skills up to date counts as a business cost. It was charged in dollars, so I'll take the sterling amount from the ••9520 statement. Full refund if cancelled at least 28 days before the event, so by about 26 Jan 2027."
+    evidence: [{gregg_upload: "Invoice_30160012.pdf (30 Nov)"}]
+    flags: [vegas-trip, non-gbp, awaiting-gbp]
+    status: approved
+    decision_note: 'Gregg 30 Nov: invoice "for a conference in Feb (see booking.com and flights for accompanying expenses)"; covered by his 4 Nov ruling "Vegas trip is business - I still need to actually book the marketing ai conference there"'
+    approved_on: 2026-11-30
