@@ -3686,3 +3686,16 @@ queue:
     status: approved
     decision_note: 'Gregg 30 Nov: invoice "for a conference in Feb (see booking.com and flights for accompanying expenses)"; covered by his 4 Nov ruling "Vegas trip is business - I still need to actually book the marketing ai conference there"'
     approved_on: 2026-11-30
+  - id: 2026-11-30-004
+    date: 2026-11-27
+    source: gmail
+    description: "Revolut transfer ZAR 4,450 to Tyron Richard Sykes (27 Nov)"
+    amount: 4450.00
+    currency: ZAR
+    proposed_category: personal
+    reasoning: "A personal loan to a friend, so it's not a business cost. Recorded so there's a trail. If the money is repaid, that's not income either."
+    evidence: [{gmail_thread: 1a22a87bba5b4df8}]
+    flags: [personal-record, not-business]
+    status: declined
+    decision_note: 'Gregg 30 Nov: "Tyron Richard Sykes is a loan to a friend"'
+    declined_on: 2026-11-30
