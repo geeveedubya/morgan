@@ -3740,3 +3740,15 @@ queue:
     status: declined
     decision_note: 'Gregg 30 Nov: "not a work trip"'
     declined_on: 2026-11-30
+  # ---------- 2026-12-01 scan (window 30 Nov – 1 Dec) ----------
+  - id: 2026-12-01-001
+    date: 2026-11-30
+    source: gmail
+    description: "Currys, LG UltraWide 34\" curved monitor (34U601B-B) £196.00 + £5.99 delivery = £201.99, order CUR2685179622, paid 30 Nov on debit card ••9520, delivery Wed 2 Dec"
+    amount: 201.99
+    currency: GBP
+    proposed_category: equipment
+    reasoning: "A large monitor bought on the card you use for business costs (Vercel, the Vegas conference), which looks like a desk set-up for client work. If it's mainly for work it's business equipment. It's under the £250 review threshold, and it counts as equipment you keep rather than a running cost."
+    evidence: [{gmail_thread: 1a22def7151c0644}]
+    flags: [equipment, confirm-business-use]
+    status: pending
