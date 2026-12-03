@@ -3775,3 +3775,26 @@ queue:
     evidence: [{gmail_thread: 1a2331a5d0363ef2}]
     flags: [new-merchant, subscription]
     status: pending
+  # ---------- 2026-12-03 scan (window 2–3 Dec) ----------
+  - id: 2026-12-03-001
+    date: 2026-12-02
+    source: gmail
+    description: "Google Workspace, oxfordcircus.co.za monthly invoice 5757941911 (2 Dec); amount only in the PDF; Google says it will be charged automatically"
+    amount: null
+    currency: null
+    proposed_category: office_costs_and_software
+    reasoning: "Your business email account. Your ruling says all Google costs except Google Ads are business. The amount is only in the PDF, so I'll take it from the card statement."
+    evidence: [{gmail_thread: 1a237ba017e24164}]
+    flags: [rule-covered, awaiting-amount]
+    status: pending
+  - id: 2026-12-03-002
+    date: 2026-12-02
+    source: gmail
+    description: "360dialog (WhatsApp Business API), invoice INV26-284176, EUR 96.53, paid 2 Dec (to media@); messaging access restored the same day"
+    amount: 96.53
+    currency: EUR
+    proposed_category: office_costs_and_software
+    reasoning: "The first bill from the WhatsApp messaging service you opened on 9 Nov for the Ask HR / King David set-up. It's software for client work, so it's a business cost. If King David is meant to pay for it, you could recharge them. It's in euros, so I'll take the sterling figure from the statement."
+    evidence: [{gmail_thread: 1a237583947ec65b}, {gmail_thread: 1a237582d1411ed8}]
+    flags: [new-merchant, non-gbp, awaiting-gbp, possible-recharge]
+    status: pending
