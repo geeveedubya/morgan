@@ -3798,3 +3798,15 @@ queue:
     evidence: [{gmail_thread: 1a237583947ec65b}, {gmail_thread: 1a237582d1411ed8}]
     flags: [new-merchant, non-gbp, awaiting-gbp, possible-recharge]
     status: pending
+  # ---------- 2026-12-05 scan (window 4–5 Dec) ----------
+  - id: 2026-12-05-001
+    date: 2026-12-04
+    source: gmail
+    description: "ElevenLabs Starter plan, US$7.20 ($6 + $1.20 UK VAT), charged £5.55 on ••7135 business card (4 Dec, receipt #2363-2188-1193, period 4 Dec – 4 Jan)"
+    amount: 5.55
+    currency: GBP
+    proposed_category: office_costs_and_software
+    reasoning: "The same subscription you approved last month (2026-11-07-001). It runs Atlas, the Arctic Ape voice agent. Stripe charged it in sterling, so the £5.55 is final. Craig hasn't opened his own account yet, so you paid again. You could add it to Arctic Ape's next invoice."
+    evidence: [{gmail_thread: 1a240a2b97aaae40}]
+    flags: [repeat-of-approved, possible-recharge]
+    status: pending
