@@ -3822,3 +3822,15 @@ queue:
     evidence: [{gmail_thread: 1a24c6de6ae94bc5}]
     flags: [rule-covered]
     status: pending
+  # ---------- 2026-12-09 scan (window 7–9 Dec; no 8 Dec digest, that run was stopped) ----------
+  - id: 2026-12-09-001
+    date: 2026-12-08
+    source: gmail
+    description: "Lovable Pro 1, £22.00 (incl. £3.67 UK VAT), receipt #2624-0191-3359, 8 Dec 2026 – 8 Jan 2027, paid on the ••7135 business card"
+    amount: 22.00
+    currency: GBP
+    proposed_category: office_costs_and_software
+    reasoning: "Your monthly Lovable plan. Your ruling says Lovable counts as software, and it was paid on the business card. It was charged in sterling, so the £22.00 is final."
+    evidence: [{gmail_thread: 1a25729b5fcb553c}]
+    flags: [rule-covered]
+    status: pending
