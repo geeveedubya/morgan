@@ -3834,3 +3834,15 @@ queue:
     evidence: [{gmail_thread: 1a25729b5fcb553c}]
     flags: [rule-covered]
     status: pending
+  # ---------- 2026-12-10 scan (window 8–10 Dec) ----------
+  - id: 2026-12-10-001
+    date: 2026-12-09
+    source: gmail
+    description: "domains.co.za domain renewal, cabana-holidays-umhlanga.co.za, 1 year (11 Dec 2026 – 10 Dec 2027), invoice 3899490, R119.00, paid by card 9 Dec (transaction 1284359599) after three failed attempts that morning"
+    amount: null
+    currency: ZAR
+    proposed_category: marketing_and_website
+    reasoning: "Your ruling says domains.co.za charges are business. The card failed three times before going through about 25 minutes later. It's in rand, so I'll take the sterling figure from the card statement."
+    evidence: [{gmail_thread: 1a2597e538c809fa}, {gmail_thread: 1a2596639cbf0543}, {gmail_thread: 1a2597e5d099e581}]
+    flags: [rule-covered, non-gbp, awaiting-gbp]
+    status: pending
