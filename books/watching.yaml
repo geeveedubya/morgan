@@ -269,3 +269,5 @@ watching:
   item: 'domains.co.za invoice 3979955 (11 Dec): January web hosting R238.00 (oxfordcircus.co.za R109 + samrosevalley.co.za R129), auto-charged 1 Jan 2027. Business under the ruling; queue it when paid. The card failed three times on 9 Dec (Cabana), so check it before 1 Jan.'
 - since: '2026-12-12'
   item: 'Echo Tax (Eli, 11 Dec) asked Gregg to authorise HMRC Income Record Viewer access for Echo Tax via the HMRC agent link in the email. Their office is closed 23 Dec (4pm) to 4 Jan. Remind Gregg until it is done; also chase the Omnia advice from Jack.'
+- since: '2026-12-14'
+  item: 'Twilio top-up £20.00 on card ••1508 (13 Dec) after the account was suspended for low balance. ••1508 is Arctic Ape''s card, so this is treated as client-paid and left out of the books. Asked Gregg to confirm in the 14 Dec digest; if it was his own money, queue it as a rechargeable cost like 2026-09-16-001.'
