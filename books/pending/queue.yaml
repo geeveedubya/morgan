@@ -3846,3 +3846,15 @@ queue:
     evidence: [{gmail_thread: 1a2597e538c809fa}, {gmail_thread: 1a2596639cbf0543}, {gmail_thread: 1a2597e5d099e581}]
     flags: [rule-covered, non-gbp, awaiting-gbp]
     status: pending
+  # ---------- 2026-12-15 scan (window 13–15 Dec) ----------
+  - id: 2026-12-15-001
+    date: 2026-12-14
+    source: gmail
+    description: "Lovable credit top-up (Pro), 50 credits, £15.00 (incl. £2.50 UK VAT), receipt #2803-1230-7725, paid 14 Dec on card ••9520"
+    amount: 15.00
+    currency: GBP
+    proposed_category: office_costs_and_software
+    reasoning: "Extra Lovable build credits on top of the monthly plan, bought the day you shipped the Command Centre updates for Arctic Ape. Your ruling says Lovable counts as software. It was charged in sterling, so the £15.00 is final."
+    evidence: [{gmail_thread: 1a27554ca3c63db0}]
+    flags: [rule-covered]
+    status: pending
