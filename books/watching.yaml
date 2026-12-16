@@ -273,3 +273,5 @@ watching:
   item: 'Twilio top-up £20.00 on card ••1508 (13 Dec) after the account was suspended for low balance. ••1508 is Arctic Ape''s card, so this is treated as client-paid and left out of the books. Asked Gregg to confirm in the 14 Dec digest; if it was his own money, queue it as a rechargeable cost like 2026-09-16-001.'
 - since: '2026-12-15'
   item: 'HeyGen subscription CANCELLED by Gregg on 14 Dec; the account stays active until 1 Jan 2027 and no further renewals are expected. The 1 Dec charge (£25.20, 2026-12-02-002) is still pending his decision.'
+- since: '2026-12-16'
+  item: 'HP Instant Ink: Gregg started a cancellation on 15 Dec. Previously booked as business (HP £1.79/month). Expect one last charge or none; stop expecting the monthly HP line after it.'
