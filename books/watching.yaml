@@ -275,3 +275,5 @@ watching:
   item: 'HeyGen subscription CANCELLED by Gregg on 14 Dec; the account stays active until 1 Jan 2027 and no further renewals are expected. The 1 Dec charge (£25.20, 2026-12-02-002) is still pending his decision.'
 - since: '2026-12-16'
   item: 'HP Instant Ink: Gregg started a cancellation on 15 Dec. Previously booked as business (HP £1.79/month). Expect one last charge or none; stop expecting the monthly HP line after it.'
+- since: '2026-12-17'
+  item: 'Supabase: a new project was launched on 16 Dec (to media@), which adds compute costs on top of the US$25 plan. Probably the Offlign prototype (Paystack test payments ran the same evening; no real money). Expect a higher Supabase bill in late December. Business under the ruling; Offlign may be rechargeable once the work is priced.'
