@@ -3858,3 +3858,15 @@ queue:
     evidence: [{gmail_thread: 1a27554ca3c63db0}]
     flags: [rule-covered]
     status: pending
+  # ---------- 2026-12-18 scan (window 16–18 Dec) ----------
+  - id: 2026-12-18-001
+    date: 2026-12-17
+    source: gmail
+    description: "Virgin Media December bill £35.00 — 50% business share = £17.50"
+    amount: 17.50
+    currency: GBP
+    proposed_category: phone_and_internet
+    reasoning: "Home broadband, which your standing ruling books at 50%. The bill is £35.00, the same as November, so the business share is £17.50."
+    evidence: [{gmail_thread: 1a283902a14d8ba8}]
+    flags: [rule-covered]
+    status: pending
