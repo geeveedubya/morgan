@@ -3763,7 +3763,9 @@ queue:
     reasoning: "Your ruling says domains.co.za hosting is always business. The card went through this month. It's in rand, so I'll take the sterling figure from the card statement."
     evidence: [{gmail_thread: 1a2307ce77feba3a}]
     flags: [rule-covered, non-gbp, awaiting-gbp]
-    status: pending
+    status: approved
+    decision_note: 'Gregg 22 Dec: "Yes" to the rule items; "Lovable and Canon Lens are business expense"; awaiting the sterling figure'
+    approved_on: 2026-12-22
   - id: 2026-12-02-002
     date: 2026-12-01
     source: gmail
@@ -3786,7 +3788,9 @@ queue:
     reasoning: "Your business email account. Your ruling says all Google costs except Google Ads are business. The amount is only in the PDF, so I'll take it from the card statement."
     evidence: [{gmail_thread: 1a237ba017e24164}]
     flags: [rule-covered, awaiting-amount]
-    status: pending
+    status: approved
+    decision_note: 'Gregg 22 Dec: "Yes" to the rule items; "Lovable and Canon Lens are business expense"; awaiting the sterling figure'
+    approved_on: 2026-12-22
   - id: 2026-12-03-002
     date: 2026-12-02
     source: gmail
@@ -3809,7 +3813,10 @@ queue:
     reasoning: "The same subscription you approved last month (2026-11-07-001). It runs Atlas, the Arctic Ape voice agent. Stripe charged it in sterling, so the £5.55 is final. Craig hasn't opened his own account yet, so you paid again. You could add it to Arctic Ape's next invoice."
     evidence: [{gmail_thread: 1a240a2b97aaae40}]
     flags: [repeat-of-approved, possible-recharge]
-    status: pending
+    status: booked
+    decision_note: 'Gregg 22 Dec: "Yes" to the rule items; "Lovable and Canon Lens are business expense"'
+    approved_on: 2026-12-22
+    booked_on: 2026-12-22
   # ---------- 2026-12-07 scan (window 6–7 Dec) ----------
   - id: 2026-12-07-001
     date: 2026-12-06
@@ -3821,7 +3828,10 @@ queue:
     reasoning: "Your monthly Claude plan. Your ruling says Anthropic costs are business unless charged on ••1508, and this was on the ••7135 business card. Same as the September and October cycles. It was charged in sterling, so £90.00 is final."
     evidence: [{gmail_thread: 1a24c6de6ae94bc5}]
     flags: [rule-covered]
-    status: pending
+    status: booked
+    decision_note: 'Gregg 22 Dec: "Yes" to the rule items; "Lovable and Canon Lens are business expense"'
+    approved_on: 2026-12-22
+    booked_on: 2026-12-22
   # ---------- 2026-12-09 scan (window 7–9 Dec; no 8 Dec digest, that run was stopped) ----------
   - id: 2026-12-09-001
     date: 2026-12-08
@@ -3833,7 +3843,10 @@ queue:
     reasoning: "Your monthly Lovable plan. Your ruling says Lovable counts as software, and it was paid on the business card. It was charged in sterling, so the £22.00 is final."
     evidence: [{gmail_thread: 1a25729b5fcb553c}]
     flags: [rule-covered]
-    status: pending
+    status: booked
+    decision_note: 'Gregg 22 Dec: "Yes" to the rule items; "Lovable and Canon Lens are business expense"'
+    approved_on: 2026-12-22
+    booked_on: 2026-12-22
   # ---------- 2026-12-10 scan (window 8–10 Dec) ----------
   - id: 2026-12-10-001
     date: 2026-12-09
@@ -3845,7 +3858,9 @@ queue:
     reasoning: "Your ruling says domains.co.za charges are business. The card failed three times before going through about 25 minutes later. It's in rand, so I'll take the sterling figure from the card statement."
     evidence: [{gmail_thread: 1a2597e538c809fa}, {gmail_thread: 1a2596639cbf0543}, {gmail_thread: 1a2597e5d099e581}]
     flags: [rule-covered, non-gbp, awaiting-gbp]
-    status: pending
+    status: approved
+    decision_note: 'Gregg 22 Dec: "Yes" to the rule items; "Lovable and Canon Lens are business expense"; awaiting the sterling figure'
+    approved_on: 2026-12-22
   # ---------- 2026-12-15 scan (window 13–15 Dec) ----------
   - id: 2026-12-15-001
     date: 2026-12-14
@@ -3857,7 +3872,10 @@ queue:
     reasoning: "Extra Lovable build credits on top of the monthly plan, bought the day you shipped the Command Centre updates for Arctic Ape. Your ruling says Lovable counts as software. It was charged in sterling, so the £15.00 is final."
     evidence: [{gmail_thread: 1a27554ca3c63db0}]
     flags: [rule-covered]
-    status: pending
+    status: booked
+    decision_note: 'Gregg 22 Dec: "Yes" to the rule items; "Lovable and Canon Lens are business expense"'
+    approved_on: 2026-12-22
+    booked_on: 2026-12-22
   # ---------- 2026-12-18 scan (window 16–18 Dec) ----------
   - id: 2026-12-18-001
     date: 2026-12-17
@@ -3869,7 +3887,10 @@ queue:
     reasoning: "Home broadband, which your standing ruling books at 50%. The bill is £35.00, the same as November, so the business share is £17.50."
     evidence: [{gmail_thread: 1a283902a14d8ba8}]
     flags: [rule-covered]
-    status: pending
+    status: booked
+    decision_note: 'Gregg 22 Dec: "Yes" to the rule items; "Lovable and Canon Lens are business expense"'
+    approved_on: 2026-12-22
+    booked_on: 2026-12-22
   # ---------- 2026-12-22 scan (window 20–22 Dec) ----------
   - id: 2026-12-22-001
     date: 2026-12-21
@@ -3881,7 +3902,10 @@ queue:
     reasoning: "A second batch of extra Lovable build credits this month, the same as 2026-12-15-001. Your ruling says Lovable counts as software. It was charged in sterling, so the £15.00 is final."
     evidence: [{gmail_thread: 1a2981645bc900ef}]
     flags: [rule-covered, repeat]
-    status: pending
+    status: booked
+    decision_note: 'Gregg 22 Dec: "Yes" to the rule items; "Lovable and Canon Lens are business expense"'
+    approved_on: 2026-12-22
+    booked_on: 2026-12-22
   - id: 2026-12-22-002
     date: 2026-12-21
     source: gmail
@@ -3892,4 +3916,7 @@ queue:
     reasoning: "A professional camera lens is business equipment if you use it mainly for client photo or video work, and personal if it's mainly a hobby. It's over the £250 review threshold, so it needs your call. If it's business, the full £899.99 price is the cost; the V12 loan repayments are not separate expenses."
     evidence: [{gmail_thread: 1a29a651cb1d26b8}, {gmail_thread: 1a29a62f5f633430}]
     flags: [equipment, over-threshold, confirm-business-use, financed]
-    status: pending
+    status: booked
+    decision_note: 'Gregg 22 Dec: "Lovable and Canon Lens are business expense"'
+    approved_on: 2026-12-22
+    booked_on: 2026-12-22

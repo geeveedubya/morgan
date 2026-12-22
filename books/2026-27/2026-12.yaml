@@ -1,0 +1,117 @@
+# Ledger 2026-12 — tax year 2026/27. Booked entries only; approvals in chat.
+month: 2026-12
+entries:
+- id: 2026-12-05-001
+  date: '2026-12-04'
+  source: gmail
+  description: 'ElevenLabs Starter plan, US$7.20 ($6 + $1.20 UK VAT), charged £5.55 on ••7135 business card (4 Dec, receipt #2363-2188-1193, period 4 Dec – 4 Jan)'
+  amount: 5.55
+  currency: GBP
+  proposed_category: office_costs_and_software
+  reasoning: The same subscription you approved last month (2026-11-07-001). It runs Atlas, the Arctic Ape voice agent. Stripe charged it in sterling, so the £5.55 is final. Craig hasn't opened his own account yet, so you paid again. You could add it to Arctic Ape's next invoice. Approved by Gregg 22 Dec under the standing rulings.
+  evidence:
+  - gmail_thread: 1a240a2b97aaae40
+  flags:
+  - repeat-of-approved
+  - possible-recharge
+  status: booked
+  approved_on: '2026-12-22'
+  booked_on: '2026-12-22'
+- id: 2026-12-07-001
+  date: '2026-12-06'
+  source: gmail
+  description: 'Anthropic Claude Max 5x, £90.00 (£75 + £15 UK VAT), receipt #2032-3265-7747, 6 Dec 2026 – 6 Jan 2027, paid 6 Dec on the ••7135 business card'
+  amount: 90.0
+  currency: GBP
+  proposed_category: office_costs_and_software
+  reasoning: Your monthly Claude plan. Your ruling says Anthropic costs are business unless charged on ••1508, and this was on the ••7135 business card. Same as the September and October cycles. It was charged in sterling, so £90.00 is final. Approved by Gregg 22 Dec under the standing rulings.
+  evidence:
+  - gmail_thread: 1a24c6de6ae94bc5
+  flags:
+  - rule-covered
+  status: booked
+  approved_on: '2026-12-22'
+  booked_on: '2026-12-22'
+- id: 2026-12-09-001
+  date: '2026-12-08'
+  source: gmail
+  description: 'Lovable Pro 1, £22.00 (incl. £3.67 UK VAT), receipt #2624-0191-3359, 8 Dec 2026 – 8 Jan 2027, paid on the ••7135 business card'
+  amount: 22.0
+  currency: GBP
+  proposed_category: office_costs_and_software
+  reasoning: Your monthly Lovable plan. Your ruling says Lovable counts as software, and it was paid on the business card. It was charged in sterling, so the £22.00 is final. Approved by Gregg 22 Dec under the standing rulings.
+  evidence:
+  - gmail_thread: 1a25729b5fcb553c
+  flags:
+  - rule-covered
+  status: booked
+  approved_on: '2026-12-22'
+  booked_on: '2026-12-22'
+- id: 2026-12-15-001
+  date: '2026-12-14'
+  source: gmail
+  description: 'Lovable credit top-up (Pro), 50 credits, £15.00 (incl. £2.50 UK VAT), receipt #2803-1230-7725, paid 14 Dec on card ••9520'
+  amount: 15.0
+  currency: GBP
+  proposed_category: office_costs_and_software
+  reasoning: Extra Lovable build credits on top of the monthly plan, bought the day you shipped the Command Centre updates for Arctic Ape. Your ruling says Lovable counts as software. It was charged in sterling, so the £15.00 is final. Approved by Gregg 22 Dec under the standing rulings.
+  evidence:
+  - gmail_thread: 1a27554ca3c63db0
+  flags:
+  - rule-covered
+  status: booked
+  approved_on: '2026-12-22'
+  booked_on: '2026-12-22'
+- id: 2026-12-18-001
+  date: '2026-12-17'
+  source: gmail
+  description: Virgin Media December bill £35.00 — 50% business share = £17.50
+  amount: 17.5
+  currency: GBP
+  proposed_category: phone_and_internet
+  reasoning: Home broadband, which your standing ruling books at 50%. The bill is £35.00, the same as November, so the business share is £17.50. Approved by Gregg 22 Dec under the standing rulings.
+  evidence:
+  - gmail_thread: 1a283902a14d8ba8
+  flags:
+  - rule-covered
+  status: booked
+  approved_on: '2026-12-22'
+  booked_on: '2026-12-22'
+- id: 2026-12-22-001
+  date: '2026-12-21'
+  source: gmail
+  description: 'Lovable credit top-up (Pro), 50 credits, £15.00 (incl. £2.50 UK VAT), receipt #2015-8333-3855, paid 21 Dec on card ••9520'
+  amount: 15.0
+  currency: GBP
+  proposed_category: office_costs_and_software
+  reasoning: A second batch of extra Lovable build credits this month, the same as 2026-12-15-001. Your ruling says Lovable counts as software. It was charged in sterling, so the £15.00 is final. Approved by Gregg 22 Dec under the standing rulings.
+  evidence:
+  - gmail_thread: 1a2981645bc900ef
+  flags:
+  - rule-covered
+  - repeat
+  status: booked
+  approved_on: '2026-12-22'
+  booked_on: '2026-12-22'
+- id: 2026-12-22-002
+  date: '2026-12-21'
+  source: gmail
+  description: London Camera Exchange, USED Canon EF 70-200mm f/2.8L IS III lens, £899.99, order LCE485777F, bought 21 Dec on V12 finance (£90.00 deposit, £809.99 loan)
+  amount: 899.99
+  currency: GBP
+  proposed_category: equipment
+  reasoning: A professional camera lens is business equipment if you use it mainly for client photo or video work, and personal if it's mainly a hobby. It's over the £250 review threshold, so it needs your call. If it's business, the full £899.99 price is the cost; the V12 loan repayments are not separate expenses. Approved by Gregg 22 Dec as a business expense.
+  evidence:
+  - gmail_thread: 1a29a651cb1d26b8
+  - gmail_thread: 1a29a62f5f633430
+  flags:
+  - equipment
+  - over-threshold
+  - confirm-business-use
+  - financed
+  status: booked
+  approved_on: '2026-12-22'
+  booked_on: '2026-12-22'
+totals:
+  income_gbp: 0
+  expenses_gbp: 1065.04
