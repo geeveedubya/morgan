@@ -3920,3 +3920,15 @@ queue:
     decision_note: 'Gregg 22 Dec: "Lovable and Canon Lens are business expense"'
     approved_on: 2026-12-22
     booked_on: 2026-12-22
+  # ---------- 2026-12-25 scan (window 23–25 Dec) ----------
+  - id: 2026-12-25-001
+    date: 2026-12-24
+    source: gmail
+    description: "Supabase — invoice VVEMGH-00008, US$32.52 paid 24 Dec (Pro plan plus extra compute for the new project, billed to media@oxfordcircus.co.za)"
+    amount: 32.52
+    currency: USD
+    proposed_category: office_costs_and_software
+    reasoning: "Your monthly Supabase plan, which is business under your standing ruling. It's US$7.52 more than the usual US$25.00 because of the new project launched on 16 Dec. It was charged in dollars, so I won't convert it; I'll take the sterling amount from the statement."
+    evidence: [{gmail_thread: 1a2a774bd6b8cc71}]
+    flags: [rule-covered, non-gbp, awaiting-gbp]
+    status: pending
