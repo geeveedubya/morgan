@@ -3932,3 +3932,26 @@ queue:
     evidence: [{gmail_thread: 1a2a774bd6b8cc71}]
     flags: [rule-covered, non-gbp, awaiting-gbp]
     status: pending
+  # ---------- 2026-12-26 scan (window 24–26 Dec) ----------
+  - id: 2026-12-26-001
+    date: 2026-12-25
+    source: gmail
+    description: "Lebara 10GB SIM-only plan renewal £5.90 — 07555 088933 (25 Dec, ref WRPKPJDCB38CFCZ3)"
+    amount: 5.90
+    currency: GBP
+    proposed_category: phone_and_internet
+    reasoning: "Business SIM under your standing ruling (all three Lebara numbers at £5.90), the same as November. Both of today's renewal emails show the same reference number, so check your statement shows two £5.90 charges."
+    evidence: [{gmail_thread: 1a2ac751d54ab716}]
+    flags: [rule-covered, shared-reference]
+    status: pending
+  - id: 2026-12-26-002
+    date: 2026-12-25
+    source: gmail
+    description: "Lebara 10GB SIM-only plan renewal £5.90 — 07368 497782 (25 Dec, ref WRPKPJDCB38CFCZ3)"
+    amount: 5.90
+    currency: GBP
+    proposed_category: phone_and_internet
+    reasoning: "Business SIM under your standing ruling (all three Lebara numbers at £5.90), the same as November. It shares a reference number with 2026-12-26-001, so check your statement shows two £5.90 charges."
+    evidence: [{gmail_thread: 1a2ac751d54ab716}]
+    flags: [rule-covered, shared-reference]
+    status: pending
