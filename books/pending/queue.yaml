@@ -3955,3 +3955,15 @@ queue:
     evidence: [{gmail_thread: 1a2ac751d54ab716}]
     flags: [rule-covered, shared-reference]
     status: pending
+  # ---------- 2026-12-28 scan (window 26–28 Dec) ----------
+  - id: 2026-12-28-001
+    date: 2026-12-26
+    source: gmail
+    description: "Apple iCloud+ 2TB monthly £8.99 (invoice 26 Dec, order MKBB96D1G1, renews 27 Jan) — 50% business share = £4.50"
+    amount: 4.50
+    currency: GBP
+    proposed_category: office_costs_and_software
+    reasoning: "Your standing ruling puts iCloud+ at 50%. This is the same as every month since September, each booked at £4.50."
+    evidence: [{gmail_thread: 1a2b619acb4591a4}]
+    flags: [rule-covered, apportioned-50]
+    status: pending
