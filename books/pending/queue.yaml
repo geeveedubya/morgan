@@ -3967,3 +3967,15 @@ queue:
     evidence: [{gmail_thread: 1a2b619acb4591a4}]
     flags: [rule-covered, apportioned-50]
     status: pending
+  # ---------- 2026-12-29 scan (window 27–29 Dec) ----------
+  - id: 2026-12-29-001
+    date: 2026-12-28
+    source: gmail
+    description: "Vercel Pro — US$24.00 ($20 + $4 UK VAT), receipt #2365-2713-9404, invoice PEQ6FDZ2-0007, period 28 Dec–27 Jan, paid 28 Dec on card ••9520"
+    amount: 24.00
+    currency: USD
+    proposed_category: office_costs_and_software
+    reasoning: "Your monthly Vercel plan, which counts as software under your ruling. It's the same as November. It was charged in dollars, so I won't convert it; I'll take the sterling amount from the ••9520 statement."
+    evidence: [{gmail_thread: 1a2be851c2eb4217}]
+    flags: [rule-covered, non-gbp, awaiting-gbp]
+    status: pending
