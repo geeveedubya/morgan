@@ -3940,9 +3940,9 @@ queue:
     amount: 5.90
     currency: GBP
     proposed_category: phone_and_internet
-    reasoning: "Business SIM under your standing ruling (all three Lebara numbers at £5.90), the same as November. Both of today's renewal emails show the same reference number, so check your statement shows two £5.90 charges."
+    reasoning: "Business SIM under your standing ruling (all three Lebara numbers at £5.90), the same as November. The reference number on the email is your Lebara account number (it appears on all three numbers' renewals), so this is a separate charge."
     evidence: [{gmail_thread: 1a2ac751d54ab716}]
-    flags: [rule-covered, shared-reference]
+    flags: [rule-covered]
     status: pending
   - id: 2026-12-26-002
     date: 2026-12-25
@@ -3951,9 +3951,9 @@ queue:
     amount: 5.90
     currency: GBP
     proposed_category: phone_and_internet
-    reasoning: "Business SIM under your standing ruling (all three Lebara numbers at £5.90), the same as November. It shares a reference number with 2026-12-26-001, so check your statement shows two £5.90 charges."
+    reasoning: "Business SIM under your standing ruling (all three Lebara numbers at £5.90), the same as November. The reference number on the email is your Lebara account number (it appears on all three numbers' renewals), so this is a separate charge."
     evidence: [{gmail_thread: 1a2ac751d54ab716}]
-    flags: [rule-covered, shared-reference]
+    flags: [rule-covered]
     status: pending
   # ---------- 2026-12-28 scan (window 26–28 Dec) ----------
   - id: 2026-12-28-001
@@ -3978,4 +3978,16 @@ queue:
     reasoning: "Your monthly Vercel plan, which counts as software under your ruling. It's the same as November. It was charged in dollars, so I won't convert it; I'll take the sterling amount from the ••9520 statement."
     evidence: [{gmail_thread: 1a2be851c2eb4217}]
     flags: [rule-covered, non-gbp, awaiting-gbp]
+    status: pending
+  # ---------- 2026-12-30 scan (window 28–30 Dec) ----------
+  - id: 2026-12-30-001
+    date: 2026-12-29
+    source: gmail
+    description: "Lebara 10GB SIM-only plan renewal £5.90 — 07884 617816 (29 Dec, ref WRPKPJDCB38CFCZ3)"
+    amount: 5.90
+    currency: GBP
+    proposed_category: phone_and_internet
+    reasoning: "Your original business number. All three Lebara numbers are business at £5.90 under your standing ruling, the same as November. It carries the same reference as the 25 Dec renewals, so that reference is your Lebara account number, not a per-payment one."
+    evidence: [{gmail_thread: 1a2c115de138781d}]
+    flags: [rule-covered]
     status: pending
