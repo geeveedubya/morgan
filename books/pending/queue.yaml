@@ -3991,3 +3991,15 @@ queue:
     evidence: [{gmail_thread: 1a2c115de138781d}]
     flags: [rule-covered]
     status: pending
+  # ---------- 2026-12-31 scan (window 29–31 Dec) ----------
+  - id: 2026-12-31-001
+    date: 2026-12-30
+    source: gmail
+    description: "Wex Photo Video order WO0001113759 — Peak Design Camera Cube v2 S-Medium £47.00 + Peak Design Travel Backpack 45L £155.00 = £202.00 (30 Dec)"
+    amount: 202.00
+    currency: GBP
+    proposed_category: equipment
+    reasoning: "A camera cube and travel backpack bought a week after the Canon lens you confirmed as business. If they're mainly for carrying work camera kit (including the Vegas trip), they're business equipment; if mainly for personal travel, they're personal. It's under the £250 review threshold. The payment method isn't shown on the order email."
+    evidence: [{gmail_thread: 1a2c8e1d060e3c05}]
+    flags: [equipment, confirm-business-use]
+    status: pending
