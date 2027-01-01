@@ -4003,3 +4003,26 @@ queue:
     evidence: [{gmail_thread: 1a2c8e1d060e3c05}]
     flags: [equipment, confirm-business-use]
     status: pending
+  # ---------- 2027-01-01 scan (window 30 Dec – 1 Jan) ----------
+  - id: 2027-01-01-001
+    date: 2026-12-31
+    source: gmail
+    description: "RingGo parking £4.00 — Jewry Street Car Park, Winchester, Thu 31 Dec 07:50–10:00, vehicle LL69UWJ"
+    amount: 4.00
+    currency: GBP
+    proposed_category: travel
+    reasoning: "Your ruling treats weekday-morning Winchester parking as business travel. It was New Year's Eve, though, and a £39.95 Josie's breakfast receipt came in the same morning, so say if this one was personal."
+    evidence: [{gmail_thread: 1a2cb14ac21ff301}]
+    flags: [rule-covered, holiday-check]
+    status: pending
+  - id: 2027-01-01-002
+    date: 2026-12-31
+    source: gmail
+    description: "RingGo parking £2.20 — Middle Brook St Car Park, Winchester, Thu 31 Dec 09:39–10:39, vehicle LL69UWJ"
+    amount: 2.20
+    currency: GBP
+    proposed_category: travel
+    reasoning: "A second weekday-morning session in Winchester the same day, which your ruling treats as travel. It overlaps the Jewry Street session above at a different car park, and it was New Year's Eve, so say if either was personal."
+    evidence: [{gmail_thread: 1a2cb14ac21ff301}]
+    flags: [rule-covered, holiday-check]
+    status: pending
