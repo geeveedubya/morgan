@@ -4026,3 +4026,37 @@ queue:
     evidence: [{gmail_thread: 1a2cb14ac21ff301}]
     flags: [rule-covered, holiday-check]
     status: pending
+  # ---------- 2027-01-02 scan (window 31 Dec – 2 Jan) ----------
+  - id: 2027-01-02-001
+    date: 2027-01-01
+    source: gmail
+    description: "domains.co.za web hosting for January 2027, invoice 3979955, R238.00 (oxfordcircus.co.za R109 + samrosevalley.co.za R129), paid by card 1 Jan"
+    amount: null
+    currency: ZAR
+    proposed_category: office_costs_and_software
+    reasoning: "Your ruling says domains.co.za hosting is business. This is the January bill that was due to auto-charge on 1 Jan, and the card went through. It's in rand, so I'll take the sterling figure from the card statement."
+    evidence: [{gmail_thread: 1a2d00f298f2a79e}]
+    flags: [rule-covered, non-gbp, awaiting-gbp]
+    status: pending
+  - id: 2027-01-02-002
+    date: 2027-01-01
+    source: gmail
+    description: "Google Workspace, oxfordcircus.co.za monthly invoice 5789869456 (January), auto-charged; amount only in the PDF"
+    amount: null
+    currency: GBP
+    proposed_category: office_costs_and_software
+    reasoning: "Your ruling puts the oxfordcircus Google Workspace under office costs and software, the same as December (2026-12-03-001). The email doesn't give the amount, so I'll take it from the statement."
+    evidence: [{gmail_thread: 1a2d35063d4bb3f8}]
+    flags: [rule-covered, awaiting-amount]
+    status: pending
+  - id: 2027-01-02-003
+    date: 2027-01-01
+    source: gmail
+    description: "Amazon order 205-5483557-6582717 — DSLRKIT tripod mount ring for the Canon 70-200mm f/2.8L, £13.06 (1 Jan)"
+    amount: 13.06
+    currency: GBP
+    proposed_category: equipment
+    reasoning: "A tripod collar for the Canon 70-200mm lens you confirmed as business on 22 Dec. If the lens is business, this accessory is too. It's a small item, charged in sterling."
+    evidence: [{gmail_thread: 1a2d34dadf79508a}]
+    flags: [equipment, follows-lens-decision]
+    status: pending
